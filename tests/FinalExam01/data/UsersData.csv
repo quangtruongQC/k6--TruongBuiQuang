@@ -1,0 +1,6 @@
+Gender,FirstName,LastName,DateOfBirthDay,DateOfBirthMonth,DateOfBirthYear,Email,Company,Newsletter,Password,ConfirmPassword
+M,User1,K6,1,1,2000,K6User1@test.com,K6TestCompany,TRUE,Password123!,Password123!
+F,User2,K6,2,2,2001,K6User2@test.com,K6TestCompany,FALSE,Password123!,Password123!
+M,User3,K6,3,3,2002,K6User3@test.com,K6,TRUE,Password123!,Password123!
+M,User4,K6,4,4,2003,K6User4@test.com,K6,TRUE,Password123!,Password123!
+F,User5,K6,5,5,2004,K6User5@test.com,K6,FALSE,Password123!,Password123!
