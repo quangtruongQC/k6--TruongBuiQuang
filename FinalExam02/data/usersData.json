@@ -1,0 +1,12 @@
+[
+  { "username": "K6test_user_01", "password": "password123", "email": "user01@test.com" },
+  { "username": "K6test_user_02", "password": "password123", "email": "user02@test.com" },
+  { "username": "K6test_user_03", "password": "password123", "email": "user03@test.com" },
+  { "username": "K6test_user_04", "password": "password123", "email": "user04@test.com" },
+  { "username": "K6test_user_05", "password": "password123", "email": "user05@test.com" },
+  { "username": "K6test_user_06", "password": "password123", "email": "user06@test.comm" },
+  { "username": "K6test_user_07", "password": "password123", "email": "user07@test.com" },
+  { "username": "K6test_user_08", "password": "password123", "email": "user08@test.com" },
+  { "username": "K6test_user_09", "password": "password123", "email": "user09@test.com" },
+  { "username": "K6test_user_10", "password": "password123", "email": "user10@test.com" }
+]

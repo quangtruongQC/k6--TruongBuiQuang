@@ -1,0 +1,20 @@
+# Final Exam 01: k6 Performance Test Framework
+
+## Overview
+This project implements a modular performance test suite for the NopCommerce e-commerce platform. It is designed to validate system stability under realistic user workflows, utilizing the **Page Object Model (POM)** design pattern for maintainability and **Probabilistic Logic** for realistic user simulation.
+
+## Project Structure
+
+```text
+FinalExam01/
+├── config/
+│   └── config.js        # Global configuration (Base URLs, Headers)
+├── data/
+│   ├── users.json       # User data pool
+│   └── products.json    # Product inventory with required logic (IDs, Quantity)
+├── pages/
+│   ├── AuthPage.js      # Encapsulates Login/Register & CSRF logic
+│   └── ProductPage.js   # Encapsulates Browsing & Cart logic
+├── tests/
+│   └── Ex1.js           # Main Test Scenario orchestration
+└── README.md

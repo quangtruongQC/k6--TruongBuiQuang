@@ -1,0 +1,67 @@
+[
+    {
+      "Gender": "M",
+      "FirstName": "User1",
+      "LastName": "K6",
+      "DateOfBirthDay": "1",
+      "DateOfBirthMonth": "1",
+      "DateOfBirthYear": "2000",
+      "Email": "K6User1@test.com",
+      "Company": "K6TestCompany",
+      "Newsletter": true,
+      "Password": "Password123!",
+      "ConfirmPassword": "Password123!"
+    },
+    {
+      "Gender": "F",
+      "FirstName": "User2",
+      "LastName": "K6",
+      "DateOfBirthDay": "2",
+      "DateOfBirthMonth": "2",
+      "DateOfBirthYear": "2001",
+      "Email": "K6User2@test.com",
+      "Company": "K6TestCompany",
+      "Newsletter": false,
+      "Password": "Password123!",
+      "ConfirmPassword": "Password123!"
+    },
+    {
+      "Gender": "M",
+      "FirstName": "User3",
+      "LastName": "K6",
+      "DateOfBirthDay": "3",
+      "DateOfBirthMonth": "3",
+      "DateOfBirthYear": "2002",
+      "Email": "K6User3@test.com",
+      "Company": "K6",
+      "Newsletter": true,
+      "Password": "Password123!",
+      "ConfirmPassword": "Password123!"
+    },
+    {
+      "Gender": "M",
+      "FirstName": "User4",
+      "LastName": "K6",
+      "DateOfBirthDay": "4",
+      "DateOfBirthMonth": "4",
+      "DateOfBirthYear": "2003",
+      "Email": "K6User4@test.com",
+      "Company": "K6",
+      "Newsletter": true,
+      "Password": "Password123!",
+      "ConfirmPassword": "Password123!"
+    },
+    {
+      "Gender": "F",
+      "FirstName": "User5",
+      "LastName": "K6",
+      "DateOfBirthDay": "5",
+      "DateOfBirthMonth": "5",
+      "DateOfBirthYear": "2004",
+      "Email": "K6User5@test.com",
+      "Company": "K6",
+      "Newsletter": false,
+      "Password": "Password123!",
+      "ConfirmPassword": "Password123!"
+    }
+  ]

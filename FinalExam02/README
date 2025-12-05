@@ -1,0 +1,21 @@
+# Final Exam 02 - k6 Performance Testing
+
+This project contains the solution for Final Exam 02, utilizing **k6** for performance testing. It implements the Page Object Model (POM) design pattern to simulate user registration, login, and data creation workflows on the test API.
+
+## 📂 Project Structure
+
+```text
+FINALEXAM02/
+├── config/
+│   └── config.js           # Configuration settings (Base URLs,)
+├── data/
+│   └── usersData.json      # Test data (User credentials for seeding/testing)
+├── mockServer/
+│   └── server.js           # Mock server configuration 
+├── pages/
+│   └── CrocodilePage.js    # Page Object Model: Encapsulates API requests/logic
+├── tests/
+│   ├── Ex2.js              # Main Exam Script (Scenarios 1 & 2)
+│   └── SetupUsers.js       # Data Seeding Script (Registers users from JSON)
+├── package.json            # Node dependencies
+└── README.md               # Project documentation
